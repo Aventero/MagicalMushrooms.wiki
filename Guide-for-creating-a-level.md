@@ -8,8 +8,17 @@ The witch is more likely to look on the bridge.
 
 ## Point of interest (POI)
 A place where the witch is more likely to look for the player.
+POI could be:
+- Places with a lot of light
+- Less hiding spots
+- Loud objects
+ - e.g object makes a sound every 10 seconds (Witch is looking towards the noise)
 
-## Elevator
-A magic elevator which move the player sideways or up/down.
+## Magic elevator
+A magic elevator which move the player sideways or up/downside.
 
-## 
+## Time zone
+An object can be manipulated with the time changing skill.
+
+## End zone
+A magic book which transports the player outside the room with a cinematic cut scene
