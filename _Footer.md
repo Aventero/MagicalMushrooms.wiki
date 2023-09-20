@@ -1,1 +1,1 @@
-- Magical Mushrooms - 
+Magical Mushrooms, not sure why we still have this name?
