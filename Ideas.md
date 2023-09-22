@@ -22,3 +22,18 @@ warum bin ich hier
 # Powerlevel magie polstergeist
 - kann ich das objekt bewegen
 - zumziehen 
+
+# Flash witch attack
+- Player can throw light at the witch to blind her temporarely
+- Or Player can take an object around and throw it against her stunning her
+
+# Progression
+- Player doesn't have every skill at the start of the game but rather finds them or collects points to unlock them inside a skill tree 
+- Or he just gets them in some kind of story mechanik 
+
+# Light / Dark 
+- Witch can turn on and off light
+
+# Teleportation
+- Wtich can teleport to another spot, suprising the player from another direction
+
