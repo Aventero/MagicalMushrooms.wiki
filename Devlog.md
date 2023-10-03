@@ -11,4 +11,4 @@ More UI
 ![grafik](https://github.com/Aventero/MagicalMushrooms/assets/52967743/1306b969-8048-46b4-8544-e54418cb327c)
 ![grafik](https://github.com/Aventero/MagicalMushrooms/assets/52967743/050bfa34-9a46-4aba-a2a1-ef7cde99f78c)
 ![grafik](https://github.com/Aventero/MagicalMushrooms/assets/52967743/a5f7d1fe-45dd-481e-85bb-c3f8d14ed745)
-![image](https://github.com/Aventero/MagicalMushrooms/assets/52967743/0060d513-110c-4eab-a152-d8047ab98157)
+![grafik](https://github.com/Aventero/MagicalMushrooms/assets/52967743/0060d513-110c-4eab-a152-d8047ab98157)
