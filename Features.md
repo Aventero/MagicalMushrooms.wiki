@@ -24,3 +24,8 @@ Skills kosten
 - Kamerafart.
 - Endziel.
 
+# Coins spawner
+- Big mushroom
+- Mushroom 
+
+
